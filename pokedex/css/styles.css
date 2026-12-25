@@ -105,6 +105,9 @@ thead{
 th{
 	height: 50px;
 	font-size: 1rem;
+	position: stick;
+	top: 0;
+	z-index: 1;
 }
 
 .pk-number{
