@@ -28,8 +28,6 @@ body::-webkit-scrollbar {
 body{
 	font-size: 20px;
 	background-color: var(--clr-primary);
-	width: 100vw;
-	height: 100vh;
 }
 
 .nav-container{
@@ -176,8 +174,6 @@ footer{
 	justify-content: center;
 	align-items: center;
 	background-color: #333;
-	bottom: 0;
-	position: relative;
 	height: 60px;
 	width: 100vw;
 }
